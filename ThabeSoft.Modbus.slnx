@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="ThabeSoft.Modbus.UnitTests/ThabeSoft.Modbus.UnitTests.csproj" />
+  <Project Path="ThabeSoft.Modbus/ThabeSoft.Modbus.csproj" Id="db282e2b-62ee-4f61-97ed-ee80a3e3a232" />
+</Solution>
